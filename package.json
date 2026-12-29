@@ -1,0 +1,15 @@
+{
+  "name": "makronytt",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Statisk MakroNytt for GitHub Pages. Data hentes og bygges av GitHub Actions.",
+  "type": "module",
+  "scripts": {
+    "refresh": "node scripts/refresh.js",
+    "build": "node scripts/build-static.js",
+    "test": "node scripts/test-score.js"
+  },
+  "engines": {
+    "node": ">=20"
+  }
+}

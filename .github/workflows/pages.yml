@@ -1,0 +1,81 @@
+name: Oppdater MakroNytt
+
+on:
+  schedule:
+    # Off-peak minutes. GitHub can delay or drop runs that start on the hour.
+    - cron: "7,22,37,52 * * * *"
+  workflow_dispatch:
+  push:
+    branches: [main]
+
+permissions:
+  contents: read
+  pages: write
+  id-token: write
+  actions: write
+
+concurrency:
+  group: pages
+  cancel-in-progress: false
+
+jobs:
+  build:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout
+        uses: actions/checkout@v6
+
+      - name: Setup Node
+        uses: actions/setup-node@v4
+        with:
+          node-version: "22"
+
+      - name: Configure Pages
+        id: pages
+        uses: actions/configure-pages@v5
+
+      - name: Restore history cache
+        uses: actions/cache/restore@v4
+        with:
+          path: .history-cache
+          key: makronytt-history-${{ github.run_id }}
+          restore-keys: |
+            makronytt-history-
+
+      - name: Load previous history
+        env:
+          PAGES_BASE_URL: ${{ steps.pages.outputs.base_url }}
+        run: node scripts/load-history.js
+
+      - name: Fetch latest data
+        env:
+          UPDATE_REASON: ${{ github.event_name }}
+        run: node scripts/refresh.js
+
+      - name: Build static site
+        run: node scripts/build-static.js
+
+      - name: Stage history cache
+        run: mkdir -p .history-cache && cp data/store.json .history-cache/store.json
+
+      - name: Save history cache
+        uses: actions/cache/save@v4
+        with:
+          path: .history-cache
+          key: makronytt-history-${{ github.run_id }}
+
+      - name: Upload Pages artifact
+        uses: actions/upload-pages-artifact@v4
+        with:
+          path: _site
+
+  deploy:
+    needs: build
+    runs-on: ubuntu-latest
+    environment:
+      name: github-pages
+      url: ${{ steps.deployment.outputs.page_url }}
+    steps:
+      - name: Deploy to GitHub Pages
+        id: deployment
+        uses: actions/deploy-pages@v4
