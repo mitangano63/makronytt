@@ -1,0 +1,5 @@
+_site/
+.history-cache/
+data/store.json.tmp
+data/job-log.jsonl
+*.log

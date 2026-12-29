@@ -1,0 +1,197 @@
+{
+  "asOf": "2026-12-28",
+  "asOfNote": "Manuelle felt (markedsprising, stance, sitater) er sist satt 28. desember 2026. Rente, siste endring og neste møte oppdateres automatisk når en gratis kilde svarer.",
+  "fedwatch": {
+    "asOf": "2026-12-28",
+    "meeting": "27. jan 2027",
+    "source": "Seed 28. des 2026. CME FedWatch kunne ikke leses automatisk (403). Tallene under er de verifiserte seed-tallene, ikke en live feed.",
+    "rows": [
+      {
+        "range": "4,00–4,25 % (hold)",
+        "now": "16 %",
+        "prevClose": "14 %",
+        "weekAgo": "16 %",
+        "monthAgo": "35 %"
+      },
+      {
+        "range": "4,25–4,50 % (heving 25 bp)",
+        "now": "84 %",
+        "prevClose": "86 %",
+        "weekAgo": "84 %",
+        "monthAgo": "65 %"
+      }
+    ],
+    "readNo": "Seed per 28. des 2026: markedet priset om lag 84–85 % sjanse for heving i januar. Dette feltet oppdateres ikke automatisk."
+  },
+  "fedProjection": {
+    "asOf": "2026-09-16",
+    "source": "https://www.federalreserve.gov/monetarypolicy/fomcprojtabl20260916.htm",
+    "note": "FOMC-projeksjoner fra møtet 15.–16. september 2026. Prikkene er antall deltakere på hvert rentenivå, slik Fed publiserte dem. 2028 og 2029 summerer til 17 i den publiserte tabellen.",
+    "years": ["2026", "2027", "2028", "2029", "Lengre sikt"],
+    "dots": {
+      "4.375": [4, 8, 0, 0, 0],
+      "4.125": [12, 6, 4, 0, 0],
+      "3.875": [2, 0, 5, 3, 2],
+      "3.750": [0, 0, 0, 0, 1],
+      "3.625": [0, 3, 3, 7, 2],
+      "3.500": [0, 0, 0, 0, 2],
+      "3.375": [0, 0, 1, 2, 1],
+      "3.250": [0, 0, 0, 0, 2],
+      "3.125": [0, 1, 4, 4, 1],
+      "3.000": [0, 0, 0, 0, 6],
+      "2.875": [0, 0, 0, 1, 1]
+    },
+    "medians": {
+      "fedFunds": [4.1, 4.1, 3.9, 3.6, 3.2],
+      "gdp": [2.3, 2.4, 2.2, 2.1, 2.0],
+      "unemployment": [4.1, 4.1, 4.1, 4.1, 4.2],
+      "pce": [3.7, 2.3, 2.1, 2.0, 2.0],
+      "corePce": [3.4, 2.5, 2.2, 2.0, 2.0]
+    }
+  },
+  "banks": {
+    "USD": {
+      "bank": "Federal Reserve (FOMC)",
+      "rateManual": "4.00%–4.25%",
+      "lastDecisionManual": {
+        "date": "2026-12-09",
+        "move": "+25 bps hike (from 3.75%–4.00%)",
+        "vote": "12-0 unanimous"
+      },
+      "nextMeetingManual": "2027-01-27",
+      "marketPricing": "85.0% chance of +25 bps hike to 4.25%–4.50% (CME FedWatch Dec 28; CondorEdge OIS 82% +25 bps)",
+      "stance": "Hawkish",
+      "quotes": [
+        "Inflation remains elevated.",
+        "The Committee will deliver price stability."
+      ],
+      "sources": [
+        "https://www.federalreserve.gov/newsevents/pressreleases/monetary20261209a.htm",
+        "https://condoredge.com/central-banks/fedwatch"
+      ]
+    },
+    "EUR": {
+      "bank": "European Central Bank (ECB)",
+      "rateManual": "2.75% Deposit Facility (2.90% MRO / 3.15% MLF)",
+      "lastDecisionManual": {
+        "date": "2026-12-17",
+        "move": "+25 bps hike (Deposit 2.50% -> 2.75%)",
+        "vote": "Governing Council decision (vote count not published)"
+      },
+      "nextMeetingManual": "2027-02-04",
+      "marketPricing": "~98.4% hold / 1.6% cut (-0.4 bps) for Feb 4; 51.6% hike priced for Mar 18, 2027 (RateProbability OIS as of Dec 28, 2026 16:00)",
+      "stance": "Moderately Hawkish (data-dependent after Dec hike)",
+      "quotes": [
+        "The energy shock that started in March has proved more persistent over recent months. This is expected to generate stronger inflationary pressures, especially in the near term.",
+        "While the risks to the inflation outlook are still to the upside, they have become more balanced... It will follow a data-dependent and meeting-by-meeting approach."
+      ],
+      "sources": [
+        "https://www.ecb.europa.eu/press/pr/date/2026/html/ecb.mp261217~97b834c192.en.html",
+        "https://rateprobability.com/ecb"
+      ]
+    },
+    "GBP": {
+      "bank": "Bank of England (BoE)",
+      "rateManual": "4.00% Bank Rate",
+      "lastDecisionManual": {
+        "date": "2026-12-17",
+        "move": "Hold at 4.00% (after Nov hike)",
+        "vote": "5-4 (4 voted to hike +25 bps to 4.25%)"
+      },
+      "nextMeetingManual": "2027-02-04",
+      "marketPricing": "82.4% chance of +25 bps hike to 4.25% (+20.6 bps priced; RateProbability SONIA OIS as of Dec 28, 2026 16:00)",
+      "stance": "Hawkish (hawkish hold, Feb hike strongly priced)",
+      "quotes": [
+        "Having increased Bank Rate in November, the Committee judges that the evidence since then does not justify a back-to-back increase at this meeting, although a further increase as soon as February is possible.",
+        "Inflationary pressure in the pipeline will continue to build the longer energy prices remain elevated."
+      ],
+      "sources": [
+        "https://www.bankofengland.co.uk/monetary-policy-summary-and-minutes/2026/december-2026",
+        "https://rateprobability.com/boe"
+      ]
+    },
+    "JPY": {
+      "bank": "Bank of Japan (BoJ)",
+      "rateManual": "1.50% Uncollateralized Overnight Call Rate",
+      "lastDecisionManual": {
+        "date": "2026-12-18",
+        "move": "+25 bps hike (from 1.25% to 1.50%, 3rd hike in 2026, 31-year high)",
+        "vote": "7-2 majority"
+      },
+      "nextMeetingManual": "2027-01-22",
+      "marketPricing": "9.6% chance of +25 bps hike (+2.4 bps) for Jan 22; 62.4% hike priced for Mar 17, 2027 (RateProbability TONA OIS as of Dec 28, 2026 16:00)",
+      "stance": "Hawkish (gradual tightening cycle continuing)",
+      "quotes": [
+        "The year-on-year rate of increase in the consumer price index (CPI, all items less fresh food) has been rising, as upward pressure on prices in business-to-business transactions has been clearly spreading to consumer prices.",
+        "There is a risk that medium- to long-term inflation expectations will rise and underlying CPI inflation will deviate upward to a level above the price stability target of 2 percent."
+      ],
+      "sources": [
+        "https://www.boj.or.jp/en/mopo/mpmdeci/mpr_2026/k261218a.pdf",
+        "https://www.nippon.com/en/articles/-/59208",
+        "https://rateprobability.com/boj"
+      ]
+    },
+    "CAD": {
+      "bank": "Bank of Canada (BoC)",
+      "rateManual": "2.75% Overnight Rate Target",
+      "lastDecisionManual": {
+        "date": "2026-12-09",
+        "move": "+25 bps hike (from 2.50% to 2.75%)",
+        "vote": "Governing Council consensus"
+      },
+      "nextMeetingManual": "2027-01-27",
+      "marketPricing": "6.4% hike (+1.6 bps) on RateProbability CORRA OIS (Dec 28); CondorEdge CORRA OIS shows 73% hold / 27% hike (+7 bps). Mar 3 meeting ~30% hike.",
+      "stance": "Neutral-to-Hawkish (hiked Dec 9, then Nov CPI dropped sharply to 2.4%)",
+      "quotes": [
+        "The economy has proven resilient while inflation is too high and cost pressures are still elevated.",
+        "This removes the monetary policy stimulus that the economy previously needed and reduces the risk that cost pressures spread broadly and become persistent inflation."
+      ],
+      "sources": [
+        "https://www.bankofcanada.ca/2026/12/fad-press-release-2026-12-09/",
+        "https://rateprobability.com/boc",
+        "https://condoredge.com/central-banks/bocwatch"
+      ]
+    },
+    "AUD": {
+      "bank": "Reserve Bank of Australia (RBA)",
+      "rateManual": "4.85% Cash Rate Target",
+      "lastDecisionManual": {
+        "date": "2026-12-08",
+        "move": "Hold at 4.85%",
+        "vote": "Unanimous"
+      },
+      "nextMeetingManual": "2027-02-09",
+      "marketPricing": "9.6% chance of -25 bps cut (-2.4 bps) / ~90.4% hold for Feb 9, 2027 (RateProbability AONIA OIS as of Dec 28, 2026 16:00)",
+      "stance": "Hawkish Hold (restrictive, but markets lean slightly toward cuts in 2027 as activity/PMIs weaken)",
+      "quotes": [
+        "Inflation remains elevated and recent data confirm that it is broadly based... Inflation is expected to return to the target band late next year but will remain above 3 per cent for most of 2027.",
+        "The Board judged that it was appropriate for financial conditions to remain restrictive for a time to support the return of inflation to target."
+      ],
+      "sources": [
+        "https://www.rba.gov.au/media-releases/2026/mr-26-33.html",
+        "https://rateprobability.com/rba"
+      ]
+    },
+    "NZD": {
+      "bank": "Reserve Bank of New Zealand (RBNZ)",
+      "rateManual": "3.00% Official Cash Rate (OCR)",
+      "lastDecisionManual": {
+        "date": "2026-12-09",
+        "move": "+25 bps hike (from 2.75% to 3.00%)",
+        "vote": "MPC consensus"
+      },
+      "nextMeetingManual": "2027-02-10",
+      "marketPricing": "N/A (free OIS feed unavailable); RBNZ Dec MPS OCR track signals two more hikes to 3.50% in 2027, and Westpac forecasts front-loaded hikes to 4.00% in 2027.",
+      "stance": "Hawkish (signalling further hikes in 2027 despite soft labor market)",
+      "quotes": [
+        "Members agreed that further increases are likely to be required if inflationary pressures evolve broadly as expected.",
+        "Annual consumers price index inflation was 3.7 percent in the September quarter... Inflation is expected to reach 4.3 percent in the December quarter."
+      ],
+      "sources": [
+        "https://www.rbnz.govt.nz/monetary-policy/monetary-policy-statement/monetary-policy-statements/2026/dec-12-09/monetary-policy-statement-december-2026/web-version",
+        "https://www.rbnz.govt.nz/news-and-events/events/2027/monetary-policy-review-and-ocr-february-2027",
+        "https://assets.dam.westpac.co.nz/is/content/wnzl/dist/all-of-bank/economic-reports/weekly-commentary/Weekly-Commentary_141226_report_14Dec26.pdf"
+      ]
+    }
+  }
+}
